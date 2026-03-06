@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stadtbücherei Buxtehude</title>
+<link rel="stylesheet" href="styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+	<style>
+	
+		body {
+		font-family: "Bebas Neue", sans-serif;
+		}
+
+		.menüBalken{
+		width: 400px;
+		height: 55px;
+		z-index: 20;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		position: fixed;
+		top: 5%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		border-radius: 50px;
+		border: 2px solid white;
+		}
+		
+		.menüPunktStart{
+		width: 70px;
+		height: 40px;
+		z-index: 21;
+		background: transparent;
+		color: white;
+		transition: background 0.5s;
+		position: fixed;
+		top: 5%;
+		left: 42%;
+		transform: translate(-50%, -50%);
+		border-radius: 50px;
+		display: flex;
+		justify-content: center;  
+		align-items: center;
+		text-align: center;
+		font-size: 19px;
+		}
+		
+		.menüPunktStart:hover{
+		background-color: white;
+		color: black;
+		}
+		
+		.menüPunktBücher{
+		width: 70px;
+		height: 40px;
+		z-index: 21;
+		background: transparent;
+		color: white;
+		transition: background 0.5s;
+		position: fixed;
+		top: 5%;
+		left: 46%;
+		transform: translate(-50%, -50%);
+		border-radius: 50px;
+		display: flex;
+		justify-content: center;  
+		align-items: center;
+		text-align: center;
+		font-size: 19px;
+		}
+		
+		.menüPunktBücher:hover{
+		background-color: white;
+		color: black;
+		}
+		
+		.menüPunktÖffnung{
+		width: 70px;
+		height: 40px;
+		z-index: 21;
+		background: transparent;
+		color: white;
+		transition: background 0.5s;
+		position: fixed;
+		top: 5%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		border-radius: 50px;
+		display: flex;
+		justify-content: center;  
+		align-items: center;
+		text-align: center;
+		font-size: 19px;
+		}
+		
+		.menüPunktÖffnung:hover{
+		background-color: white;
+		color: black;
+		}
+		
+		.menüPunktAktuelles{
+		width: 70px;
+		height: 40px;
+		z-index: 21;
+		background: transparent;
+		color: white;
+		transition: background 0.5s;
+		position: fixed;
+		top: 5%;
+		left: 54%;
+		transform: translate(-50%, -50%);
+		border-radius: 50px;
+		display: flex;
+		justify-content: center;  
+		align-items: center;
+		text-align: center;
+		font-size: 19px;
+		}
+		
+		.menüPunktAktuelles:hover{
+		background-color: white;
+		color: black;
+		}
+		
+		.menüPunktKontakt{
+		width: 70px;
+		height: 40px;
+		z-index: 21;
+		background: transparent;
+		color: white;
+		transition: background 0.5s;
+		position: fixed;
+		top: 5%;
+		left: 58%;
+		transform: translate(-50%, -50%);
+		border-radius: 50px;
+		display: flex;
+		justify-content: center;  
+		align-items: center;
+		text-align: center;
+		font-size: 19px;
+		}
+		
+		.menüPunktKontakt:hover{
+		background-color:white;
+		color: black;
+		}
+		
+		.backround img{
+		width: 1916px;
+		height: auto;
+		position: fixed;
+		z-index: 2;
+		top: 30%;
+		left: 0%;
+		border-radius: 50px;
+		transition: top 0.5s;
+		border: 2px solid white;
+		}
+		
+		.explore{
+		width: 170px;
+		height: 60px;
+		z-index: 21;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		color: white;
+		transition: background 0.5s;
+		position: fixed;
+		top: 30%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		border-radius: 50px;
+		display: flex;
+		justify-content: center;  
+		align-items: center;
+		transition: background 0.5s, width 0.5s, height 0.2s;
+		border: 2px solid white;
+		font-size: 20px;
+		}
+		
+		.explore:hover{
+		background-color:white;
+		width: 160px;
+		height: 50px;
+		}
+		
+		.abstractyellow img{
+		width: 2000px;
+		height: auto;
+		position: fixed;
+		z-index: 1;
+		top: -50%;
+		left: 0%;
+		}
+		
+		.logo img{
+		width: 100px;
+		height: auto;
+		position: fixed;
+		z-index: 99;
+		top: 0%;
+		left: 0%;
+		transition: width 0.5s, height 0.5s;
+		}
+		
+		.logo img:hover{
+		width: 110px;
+		height: auto;
+		}
+		
+		.logotext{
+		color: white;
+		width: 20px;
+		height: auto;
+		position: fixed;
+		top: 5.5%;
+		left: 10%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: left;
+		font-size: 30px;
+		background: transparent;
+		z-index: 999;
+		}
+		
+		.montag{
+		color: white;
+		width: 500px;
+		height: 100px;
+		position: fixed;
+		top: 50%;
+		left: 23%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		font-size: 30px;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		z-index: 999;
+		border-radius: 50px;
+		flex-direction: column;
+		gap: 1px;
+		transition: background 0.5s;
+		}
+		
+		.montag:hover{
+		color: black;
+		background: white;
+		}
+		
+		.dienstag{
+		color: white;
+		width: 500px;
+		height: 100px;
+		position: fixed;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		font-size: 30px;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		z-index: 999;
+		border-radius: 50px;
+		flex-direction: column;
+		gap: 1px;
+		transition: background 0.5s;
+		}
+		
+		.dienstag:hover{
+		color: black;
+		background: white;
+		}
+		
+		.mittwoch{
+		color: white;
+		width: 500px;
+		height: 100px;
+		position: fixed;
+		top: 50%;
+		left: 77%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		font-size: 30px;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		z-index: 999;
+		border-radius: 50px;
+		flex-direction: column;
+		gap: 1px;
+		transition: background 0.5s;
+		}
+		
+		.mittwoch:hover{
+		color: red;
+		background: white;
+		}
+		
+		.donnerstag{
+		color: white;
+		width: 500px;
+		height: 100px;
+		position: fixed;
+		top: 63%;
+		left: 28.6%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		font-size: 30px;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		z-index: 999;
+		border-radius: 50px;
+		flex-direction: column;
+		gap: 1px;
+		transition: background 0.5s;
+		}
+		
+		.donnerstag:hover{
+		color: black;
+		background: white;
+		}
+		
+		.freitag{
+		color: white;
+		width: 500px;
+		height: 100px;
+		position: fixed;
+		top: 63%;
+		left: 71.6%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		font-size: 30px;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		z-index: 999;
+		border-radius: 50px;
+		flex-direction: column;
+		gap: 1px;
+		transition: background 0.5s;
+		}
+		
+		.freitag:hover{
+		color: black;
+		background: white;
+		}
+		
+		.samstag{
+		color: white;
+		width: 500px;
+		height: 100px;
+		position: fixed;
+		top: 76%;
+		left: 32.6%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		font-size: 30px;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		z-index: 999;
+		border-radius: 50px;
+		flex-direction: column;
+		gap: 1px;
+		transition: background 0.5s;
+		}
+		
+		.samstag:hover{
+		color: black;
+		background: white;
+		}
+		
+		.sonntag{
+		color: white;
+		width: 500px;
+		height: 100px;
+		position: fixed;
+		top: 76%;
+		left: 67.6%;
+		transform: translate(-50%, -50%);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		text-align: center;
+		font-size: 30px;
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		z-index: 999;
+		border-radius: 50px;
+		flex-direction: column;
+		gap: 1px;
+		transition: background 0.5s;
+		}
+		
+		.sonntag:hover{
+		color: red;
+		background: white;
+		}
+		
+		.OpenPic {
+		width: 100px;
+		height: 100px;
+		position: fixed;
+		top: 0px;
+		left: 0px;
+		z-index: 5;
+		}
+		
+		.strich {
+		background: rgba(255, 255, 255, 0.2);
+		backdrop-filter: blur(5px);
+		width: 1000px;
+		height: 5px;
+		position: fixed;
+		top: 30%;
+		left: 50%;
+		z-index: 20;
+		transform: translateX(-50%);
+		border: 1px solid white;
+		border-radius: 30px;
+		}
+		
+	</style>
+</head>
+<body>
+
+<div class="strich"></div>
+
+<div class="sonntag">
+    <b>Sonntag</b>
+    <span>Geschlossen</span>
+</div>
+
+<div class="samstag">
+    <b>Samstag</b>
+    <span>10:00 - 13:00</span>
+</div>
+
+<div class="freitag">
+    <b>Freitag</b>
+    <span>14:00 - 18:00</span>
+</div>
+
+<div class="donnerstag">
+    <b>Donnerstag</b>
+    <span>10:00 - 19:00</span>
+</div>
+
+<div class="mittwoch">
+    <b>Mittwoch</b>
+    <span>Geschlossen</span>
+</div>
+
+<div class="dienstag">
+    <b>Dienstag</b>
+    <span>10:00 - 18:00</span>
+</div>
+
+<div class="montag">
+    <b>Montag</b>
+    <span>14:00 - 18:00</span>
+</div>
+
+<div class="logotext"></div>
+
+<div class="logotext">Stadtbücherei Buxtehude</div>
+
+<div class="menüBalken"></div>
+
+<a href="index.html">
+	<div class="menüPunktStart"></div>
+	<div class="menüPunktStart">start</div>
+</a>
+
+<a href="bücher.php">
+	<div class="menüPunktBücher"></div>
+	<div class="menüPunktBücher">Bücher</div>
+</a>
+
+<a href="öffnungszeiten.html">
+	<div class="menüPunktÖffnung"></div>
+	<div class="menüPunktÖffnung">Öffnung</div>
+</a>
+
+<a href="aktuelles.php">
+	<div class="menüPunktAktuelles"></div>
+	<div class="menüPunktAktuelles">Aktuelles</div>
+</a>
+
+<a href="kontakt.html">
+	<div class="menüPunktKontakt"></div>
+	<div class="menüPunktKontakt">Kontakt</div>
+</a>
+
+<a href="index.html">
+	<div class="logo">
+		<img src="logo.png">
+	</div>
+</a>
+
+<a href="bücher.php">
+	<div class="explore"></div>
+	<div class="explore">explore⬈</div>
+</a>
+
+<div class="OpenPic">
+	<img src="OpenPic.png">
+</div>
+
+</body>
+

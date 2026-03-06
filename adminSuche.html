@@ -1,0 +1,47 @@
+<html><head><title>Suchen</title>
+</head>
+<body>
+
+<video autoplay muted loop id="bg-video">
+  <source src="Abstract wavy Background.mp4" type="video/mp4">
+</video>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="suchenStyles.css">
+
+<h1>Admin Suche</h1>
+
+<h2>Bibliothek:</h2>
+<div class="search-box">
+    <form action="adminBib.php" method="post">
+        <input type="text" name="search" placeholder="BibliothekID eingeben...">
+        <button type="submit">Suchen</button>
+    </form>
+</div>
+
+<h2>Kunden:</h2>
+<div class="search-box">
+    <form action="adminKun.php" method="post">
+        <input type="text" name="search" placeholder="KundenID suchen...">
+        <button type="submit">Suchen</button>
+    </form>
+</div>
+
+<h2>Buecher:</h2>
+<div class="search-box">
+    <form action="adminBuc.php" method="post">
+        <input type="text" name="search" placeholder="BuecherID suchen...">
+        <button type="submit">Suchen</button>
+    </form>
+</div>
+
+<h2>Ausleihe:</h2>
+<div class="search-box">
+    <form action="adminAus.php" method="post">
+        <input type="text" name="search" placeholder="AusleiheID suchen...">
+        <button type="submit">Suchen</button>
+    </form>
+</div>
+
+</body>
+</html>
